@@ -1,0 +1,11 @@
+.vs/
+*.csproj.user
+*.suo
+*.user
+*.sln.docstates
+obj/
+bin/
+
+OrdersDB.db
+OrdersDB.db-shm
+OrdersDB.db-wal
